@@ -18,4 +18,4 @@
 
 `2022.03 – 2028.02`&ensp;**Soongsil University** · B.S. in Computer Science, expected Feb 2028\
 `2025.04 – 2026.02`&ensp;**Software Maestro** · Outstanding Trainee · Global AI·SW Program (U.S.)\
-`2022.07 – 2026.07`&ensp;**SCCC** · Soongsil University algorithm club member
+`2022.07 – 2026.07`&ensp;**SCCC** · Member · 2× SCON Silver Award
