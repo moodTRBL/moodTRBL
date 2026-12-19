@@ -1,3 +1,5 @@
+<img src="./profile-line.svg" width="100%" height="4" alt="" />
+
 **WORK**
 
 `2026.07 – Present`&ensp;**Asteromorph** · Software Engineer Intern
