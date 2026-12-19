@@ -12,5 +12,5 @@
 
 - `2022.03 – 2028.02` **Soongsil University** · B.S. in Computer Science, expected Feb 2028
 - `2026.01 – 2026.02` **Software Maestro** · Global AI·SW Training Program, United States
-- `2025.04 – 2025.11` **Software Maestro** · Trainee · Outstanding Trainee Award
+- `2025.04 – 2025.11` **Software Maestro** · Outstanding Trainee
 - `2022.07 – 2026.07` **SCCC** · Soongsil University algorithm club member
