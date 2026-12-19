@@ -7,7 +7,7 @@
 **PROJECTS**
 
 `2026.04 – 2026.06`&ensp;**[Wintergate](https://github.com/glayzrr/wintergate)** · Lightweight API gateway\
-`2026.02          `&ensp;**[Turso](https://github.com/tursodatabase/turso)** · Open-source contributor\
+`2026.02`&ensp;**[Turso](https://github.com/tursodatabase/turso)** · Open-source contributor\
 `2025.04 – 2025.09`&ensp;**[ALIKE](https://github.com/somabut/order-agent-service)** · Automated ordering for accessible kiosks
 
 ---
