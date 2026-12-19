@@ -1,15 +1,19 @@
-**Work**
+**WORK**
 
-- `2026.07 – Present` **Asteromorph** · Software Engineer Intern
+`2026.07 – Present`&ensp;**Asteromorph** · Software Engineer Intern
 
-**Projects**
+---
 
-- `2026.04 – 2026.06` **[Wintergate](https://github.com/glayzrr/wintergate)** · Lightweight API gateway
-- `2026.02` **[Turso](https://github.com/tursodatabase/turso)** · Open-source contributor
-- `2025.04 – 2025.09` **[ALIKE](https://github.com/somabut/order-agent-service)** · Automated ordering for accessible kiosks
+**PROJECTS**
 
-**Background**
+`2026.04 – 2026.06`&ensp;**[Wintergate](https://github.com/glayzrr/wintergate)** · Lightweight API gateway\
+`2026.02          `&ensp;**[Turso](https://github.com/tursodatabase/turso)** · Open-source contributor\
+`2025.04 – 2025.09`&ensp;**[ALIKE](https://github.com/somabut/order-agent-service)** · Automated ordering for accessible kiosks
 
-- `2022.03 – 2028.02` **Soongsil University** · B.S. in Computer Science, expected Feb 2028
-- `2025.04 – 2026.02` **Software Maestro** · Outstanding Trainee · Global AI·SW Program (U.S.)
-- `2022.07 – 2026.07` **SCCC** · Soongsil University algorithm club member
+---
+
+**BACKGROUND**
+
+`2022.03 – 2028.02`&ensp;**Soongsil University** · B.S. in Computer Science, expected Feb 2028\
+`2025.04 – 2026.02`&ensp;**Software Maestro** · Outstanding Trainee · Global AI·SW Program (U.S.)\
+`2022.07 – 2026.07`&ensp;**SCCC** · Soongsil University algorithm club member
