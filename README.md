@@ -8,7 +8,7 @@
 - `2026.02` **[Turso](https://github.com/tursodatabase/turso)** · Open-source contributor
 - `2025.04 – 2025.09` **[ALIKE](https://github.com/somabut/order-agent-service)** · Automated ordering for accessible kiosks
 
-**Education**
+**Background**
 
 - `2022.03 – 2028.02` **Soongsil University** · B.S. in Computer Science, expected Feb 2028
 - `2025.04 – 2026.02` **Software Maestro** · Outstanding Trainee → Global AI·SW Program (U.S.)
